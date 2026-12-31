@@ -1,0 +1,49 @@
+{
+  "project": "Booking screen draft",
+  "locales": [
+    "en",
+    "ur",
+    "hi",
+    "ur-latn"
+  ],
+  "directions": {
+    "en": "ltr",
+    "ur": "ltr",
+    "hi": "ltr",
+    "ur-latn": "rtl"
+  },
+  "layout": {
+    "logical_properties": false,
+    "nastaliq_line_height": 1.2
+  },
+  "screens": [
+    {
+      "name": "booking",
+      "strings": [
+        {
+          "key": "greeting",
+          "en": "Hello {name}, your visit is booked.",
+          "ur": "Hello, booked.",
+          "hi": "",
+          "ur-latn": "سلام، بک ہو گیا۔"
+        },
+        {
+          "key": "greeting",
+          "en": "Hello again.",
+          "ur": "سلام",
+          "hi": "नमस्ते",
+          "ur-latn": "Assalam o alaikum"
+        }
+      ],
+      "images": [
+        {
+          "src": "team.jpg",
+          "decorative": false,
+          "alt": {
+            "en": "Team"
+          }
+        }
+      ]
+    }
+  ]
+}

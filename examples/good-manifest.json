@@ -1,0 +1,54 @@
+{
+  "project": "TechAura booking screen",
+  "locales": [
+    "en",
+    "ur",
+    "hi",
+    "ur-latn"
+  ],
+  "directions": {
+    "en": "ltr",
+    "ur": "rtl",
+    "hi": "ltr",
+    "ur-latn": "ltr"
+  },
+  "layout": {
+    "logical_properties": true,
+    "bidi_isolation": true,
+    "nastaliq_line_height": 2.0,
+    "devanagari_line_height": 1.5
+  },
+  "screens": [
+    {
+      "name": "booking",
+      "strings": [
+        {
+          "key": "greeting",
+          "en": "Hello {name}, your visit is booked.",
+          "ur": "سلام {name}، آپ کی ملاقات بک ہو گئی ہے۔",
+          "hi": "नमस्ते {name}, आपकी मुलाकात बुक हो गई है।",
+          "ur-latn": "Assalam o alaikum {name}, aap ki mulaqat book ho gayi hai."
+        },
+        {
+          "key": "reminder",
+          "en": "We will call you before {time}.",
+          "ur": "ہم {time} سے پہلے آپ کو کال کریں گے۔",
+          "hi": "हम {time} से पहले आपको कॉल करेंगे।",
+          "ur-latn": "Hum {time} se pehle aap ko call karein ge."
+        }
+      ],
+      "images": [
+        {
+          "src": "team.jpg",
+          "decorative": false,
+          "alt": {
+            "en": "Our support team at work",
+            "ur": "ہماری سپورٹ ٹیم کام کرتے ہوئے",
+            "hi": "हमारी सहायता टीम काम करते हुए",
+            "ur-latn": "Hamari support team kaam karte hue"
+          }
+        }
+      ]
+    }
+  ]
+}
